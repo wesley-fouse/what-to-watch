@@ -1,7 +1,7 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-11-28T17:31:22.037Z",
+ "updated": "2026-11-29T17:48:42.996Z",
  "count": 149,
  "films": [
   {
@@ -17,7 +17,7 @@
     "Documentary"
    ],
    "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-   "poster": "/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+   "poster": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
    "rating": 8.5,
    "watchLink": "https://www.themoviedb.org/movie/1765072-you-can-see-everything/watch?locale=US",
    "providers": {
@@ -9198,7 +9198,7 @@
    ],
    "overview": "In an American desert town circa 1955, the itinerary of a Junior Stargazer/Space Cadet convention is spectacularly disrupted by world-changing events.",
    "poster": "/hfo7pvL9Fys7rocfL4VOzw9qDEQ.jpg",
-   "rating": 6.4,
+   "rating": 6.5,
    "watchLink": "https://www.themoviedb.org/movie/747188-asteroid-city/watch?locale=US",
    "providers": {
     "stream": [
@@ -10249,7 +10249,13 @@
    "rating": 6.5,
    "watchLink": "https://www.themoviedb.org/movie/9664-flyboys/watch?locale=US",
    "providers": {
-    "stream": [],
+    "stream": [
+     {
+      "id": 257,
+      "name": "fuboTV",
+      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+     }
+    ],
     "free": [
      {
       "id": 2383,
@@ -11138,7 +11144,7 @@
     "Mystery"
    ],
    "overview": "In honor of his birthday, San Francisco banker Nicholas Van Orton, a financial genius and a cold-hearted loner, receives an unusual present from his younger brother, Conrad: a gift certificate to play a unique kind of game. In nary a nanosecond, Nicholas finds himself consumed by a dangerous set of ever-changing rules, unable to distinguish where the charade ends and reality begins.",
-   "poster": "/eRInC7NTiDkt6dnm7Ryzu4hQZEs.jpg",
+   "poster": "/4UOa079915QjiTA2u5hT2yKVgUu.jpg",
    "rating": 7.6,
    "watchLink": "https://www.themoviedb.org/movie/2649-the-game/watch?locale=US",
    "providers": {
@@ -12131,6 +12137,11 @@
    "watchLink": "https://www.themoviedb.org/movie/103-taxi-driver/watch?locale=US",
    "providers": {
     "stream": [
+     {
+      "id": 361,
+      "name": "TCM",
+      "logo": "/7LA3wg2A01nyV3PCLN01WNOVhcT.png"
+     },
      {
       "id": 2745,
       "name": "Sony Pictures Core Amazon Channel",
@@ -13215,11 +13226,6 @@
       "logo": "/dMMp97ZdEkokwbdjqeM12Xk0acu.png"
      },
      {
-      "id": 2383,
-      "name": "Philo",
-      "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
-     },
-     {
       "id": 2736,
       "name": "Brew",
       "logo": "/mwGw3KrIZxnACdeojp2a5cO41hi.png"
@@ -13500,6 +13506,11 @@
      }
     ],
     "free": [
+     {
+      "id": 2383,
+      "name": "Philo",
+      "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+     },
      {
       "id": 207,
       "name": "The Roku Channel",
