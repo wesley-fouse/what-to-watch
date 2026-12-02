@@ -1,8 +1,8 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-11-30T22:30:29.181Z",
- "count": 148,
+ "updated": "2026-12-02T06:53:50.413Z",
+ "count": 147,
  "films": [
   {
    "slug": "you-can-see-everything",
@@ -85,11 +85,6 @@
    "watchLink": "https://www.themoviedb.org/movie/2924-backdraft/watch?locale=US",
    "providers": {
     "stream": [
-     {
-      "id": 257,
-      "name": "fuboTV",
-      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
-     },
      {
       "id": 583,
       "name": "MGM+ Amazon Channel",
@@ -1187,6 +1182,11 @@
    "providers": {
     "stream": [
      {
+      "id": 337,
+      "name": "Disney Plus",
+      "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+     },
+     {
       "id": 15,
       "name": "Hulu",
       "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
@@ -1268,6 +1268,11 @@
    "watchLink": "https://www.themoviedb.org/movie/674324-the-banshees-of-inisherin/watch?locale=US",
    "providers": {
     "stream": [
+     {
+      "id": 337,
+      "name": "Disney Plus",
+      "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+     },
      {
       "id": 15,
       "name": "Hulu",
@@ -1569,6 +1574,11 @@
       "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
      },
      {
+      "id": 258,
+      "name": "Criterion Channel",
+      "logo": "/32XVilXkVbrwV96O3N5i0rtuyd6.png"
+     },
+     {
       "id": 1899,
       "name": "HBO Max",
       "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
@@ -1764,7 +1774,13 @@
    "rating": 7.1,
    "watchLink": "https://www.themoviedb.org/movie/1495-kingdom-of-heaven/watch?locale=US",
    "providers": {
-    "stream": [],
+    "stream": [
+     {
+      "id": 337,
+      "name": "Disney Plus",
+      "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+     }
+    ],
     "free": [],
     "rent": [
      {
@@ -2004,11 +2020,6 @@
    "providers": {
     "stream": [
      {
-      "id": 257,
-      "name": "fuboTV",
-      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
-     },
-     {
       "id": 583,
       "name": "MGM+ Amazon Channel",
       "logo": "/gk7O3l9qHttE9F3hgDNnhbhlOs7.png"
@@ -2110,19 +2121,9 @@
    "providers": {
     "stream": [
      {
-      "id": 8,
-      "name": "Netflix",
-      "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-     },
-     {
       "id": 2528,
       "name": "YouTube TV",
       "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
-     },
-     {
-      "id": 1796,
-      "name": "Netflix Standard with Ads",
-      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
      }
     ],
     "free": [],
@@ -2301,19 +2302,9 @@
    "providers": {
     "stream": [
      {
-      "id": 9,
-      "name": "Amazon Prime Video",
-      "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-     },
-     {
       "id": 386,
       "name": "Peacock Premium",
       "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
-     },
-     {
-      "id": 2100,
-      "name": "Amazon Prime Video with Ads",
-      "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
      },
      {
       "id": 1855,
@@ -2816,9 +2807,9 @@
    "providers": {
     "stream": [
      {
-      "id": 257,
-      "name": "fuboTV",
-      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+      "id": 337,
+      "name": "Disney Plus",
+      "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
      },
      {
       "id": 2528,
@@ -3401,7 +3392,13 @@
    "rating": 6.9,
    "watchLink": "https://www.themoviedb.org/movie/11873-the-color-of-money/watch?locale=US",
    "providers": {
-    "stream": [],
+    "stream": [
+     {
+      "id": 337,
+      "name": "Disney Plus",
+      "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+     }
+    ],
     "free": [],
     "rent": [
      {
@@ -4413,11 +4410,6 @@
    "providers": {
     "stream": [
      {
-      "id": 8,
-      "name": "Netflix",
-      "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-     },
-     {
       "id": 2303,
       "name": "Paramount Plus Premium",
       "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
@@ -4436,11 +4428,6 @@
       "id": 633,
       "name": "Paramount+ Roku Premium Channel",
       "logo": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
-     },
-     {
-      "id": 1796,
-      "name": "Netflix Standard with Ads",
-      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
      },
      {
       "id": 2745,
@@ -5386,7 +5373,13 @@
    "rating": 7.2,
    "watchLink": "https://www.themoviedb.org/movie/319888-eddie-the-eagle/watch?locale=US",
    "providers": {
-    "stream": [],
+    "stream": [
+     {
+      "id": 337,
+      "name": "Disney Plus",
+      "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+     }
+    ],
     "free": [],
     "rent": [
      {
@@ -6672,7 +6665,18 @@
    "watchLink": "https://www.themoviedb.org/movie/473033-uncut-gems/watch?locale=US",
    "providers": {
     "stream": [],
-    "free": [],
+    "free": [
+     {
+      "id": 207,
+      "name": "The Roku Channel",
+      "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+     },
+     {
+      "id": 538,
+      "name": "Plex",
+      "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+     }
+    ],
     "rent": [
      {
       "id": 10,
@@ -8010,7 +8014,13 @@
    "rating": 7.8,
    "watchLink": "https://www.themoviedb.org/movie/10774-network/watch?locale=US",
    "providers": {
-    "stream": [],
+    "stream": [
+     {
+      "id": 361,
+      "name": "TCM",
+      "logo": "/7LA3wg2A01nyV3PCLN01WNOVhcT.png"
+     }
+    ],
     "free": [],
     "rent": [
      {
@@ -8175,7 +8185,13 @@
    "rating": 6.6,
    "watchLink": "https://www.themoviedb.org/movie/945729-a-haunting-in-venice/watch?locale=US",
    "providers": {
-    "stream": [],
+    "stream": [
+     {
+      "id": 337,
+      "name": "Disney Plus",
+      "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+     }
+    ],
     "free": [],
     "rent": [
      {
@@ -8253,6 +8269,11 @@
    "watchLink": "https://www.themoviedb.org/movie/505026-death-on-the-nile/watch?locale=US",
    "providers": {
     "stream": [
+     {
+      "id": 337,
+      "name": "Disney Plus",
+      "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+     },
      {
       "id": 15,
       "name": "Hulu",
@@ -8733,6 +8754,11 @@
       "id": 235,
       "name": "YouTube Free",
       "logo": "/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
+     },
+     {
+      "id": 538,
+      "name": "Plex",
+      "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
      }
     ],
     "rent": [
@@ -8844,108 +8870,6 @@
       "id": 7,
       "name": "Fandango At Home",
       "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
-     }
-    ],
-    "buy": [
-     {
-      "id": 10,
-      "name": "Amazon Video",
-      "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-     },
-     {
-      "id": 2,
-      "name": "Apple TV Store",
-      "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-     },
-     {
-      "id": 3,
-      "name": "Google Play Movies",
-      "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
-     },
-     {
-      "id": 192,
-      "name": "YouTube",
-      "logo": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png"
-     },
-     {
-      "id": 7,
-      "name": "Fandango At Home",
-      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
-     }
-    ]
-   }
-  },
-  {
-   "slug": "blade-runner-2049",
-   "url": "https://letterboxd.com/film/blade-runner-2049/",
-   "tmdbId": 335984,
-   "tmdbType": "movie",
-   "idv": 2,
-   "title": "Blade Runner 2049",
-   "year": 2017,
-   "runtime": 164,
-   "genres": [
-    "Science Fiction",
-    "Drama"
-   ],
-   "overview": "Thirty years after the events of the first film, a new blade runner, LAPD Officer K, unearths a long-buried secret that has the potential to plunge what's left of society into chaos. K's discovery leads him on a quest to find Rick Deckard, a former LAPD blade runner who has been missing for 30 years.",
-   "poster": "/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
-   "rating": 7.6,
-   "watchLink": "https://www.themoviedb.org/movie/335984-blade-runner-2049/watch?locale=US",
-   "providers": {
-    "stream": [
-     {
-      "id": 9,
-      "name": "Amazon Prime Video",
-      "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-     },
-     {
-      "id": 2616,
-      "name": "Paramount Plus Essential",
-      "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
-     },
-     {
-      "id": 2100,
-      "name": "Amazon Prime Video with Ads",
-      "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-     }
-    ],
-    "free": [],
-    "rent": [
-     {
-      "id": 10,
-      "name": "Amazon Video",
-      "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-     },
-     {
-      "id": 2,
-      "name": "Apple TV Store",
-      "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-     },
-     {
-      "id": 3,
-      "name": "Google Play Movies",
-      "logo": "/aZRENwYILujqs0RVOZutTh0BVGV.png"
-     },
-     {
-      "id": 192,
-      "name": "YouTube",
-      "logo": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png"
-     },
-     {
-      "id": 7,
-      "name": "Fandango At Home",
-      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
-     },
-     {
-      "id": 486,
-      "name": "Spectrum On Demand",
-      "logo": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png"
-     },
-     {
-      "id": 538,
-      "name": "Plex",
-      "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
      }
     ],
     "buy": [
@@ -10249,7 +10173,13 @@
    "rating": 6.5,
    "watchLink": "https://www.themoviedb.org/movie/9664-flyboys/watch?locale=US",
    "providers": {
-    "stream": [],
+    "stream": [
+     {
+      "id": 257,
+      "name": "fuboTV",
+      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+     }
+    ],
     "free": [
      {
       "id": 2383,
@@ -11311,7 +11241,7 @@
     "Thriller",
     "Crime"
    ],
-   "overview": "Driver is a skilled Hollywood stuntman who moonlights as a getaway driver for criminals. Though he projects an icy exterior, lately he's been warming up to a pretty neighbor named Irene and her young son, Benicio. When Irene's husband gets out of jail, he enlists Driver's help in a million-dollar heist. The job goes horribly wrong, and Driver must risk his life to protect Irene and Benicio from the vengeful masterminds behind the robbery.",
+   "overview": "A skilled Hollywood stuntman moonlights as a getaway driver for criminals while maintaining an icy exterior. He gradually warms up to his neighbor Irene and her young son, Benicio. When Irene's husband is released from prison, he enlists the stuntman's help in a million-dollar heist that goes horribly wrong, putting their lives in danger.",
    "poster": "/602vevIURmpDfzbnv5Ubi6wIkQm.jpg",
    "rating": 7.6,
    "watchLink": "https://www.themoviedb.org/movie/64690-drive/watch?locale=US",
@@ -11515,6 +11445,11 @@
       "id": 9,
       "name": "Amazon Prime Video",
       "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     },
+     {
+      "id": 337,
+      "name": "Disney Plus",
+      "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
      },
      {
       "id": 15,
@@ -12347,6 +12282,11 @@
       "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
      },
      {
+      "id": 1854,
+      "name": "AMC Plus Apple TV channel",
+      "logo": "/wLl5LRLVC6UOSaUlsmuzY0H9LS1.png"
+     },
+     {
       "id": 582,
       "name": "Paramount+ Amazon Channel",
       "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
@@ -12517,11 +12457,6 @@
       "id": 7,
       "name": "Fandango At Home",
       "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
-     },
-     {
-      "id": 331,
-      "name": "FlixFling",
-      "logo": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png"
      }
     ],
     "buy": [
@@ -12576,6 +12511,11 @@
       "id": 2616,
       "name": "Paramount Plus Essential",
       "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
+     },
+     {
+      "id": 636,
+      "name": "MGM Plus Roku Premium Channel",
+      "logo": "/surh9i8VYeeq9186fKHnUg5Q5dg.png"
      },
      {
       "id": 34,
@@ -13081,6 +13021,11 @@
       "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
      },
      {
+      "id": 2785,
+      "name": "JustWatch TV Plus",
+      "logo": "/bSAgNVOaVZcmdts8TZSp0nYxsD3.png"
+     },
+     {
       "id": 2383,
       "name": "Philo",
       "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
@@ -13530,6 +13475,11 @@
    "watchLink": "https://www.themoviedb.org/movie/515001-jojo-rabbit/watch?locale=US",
    "providers": {
     "stream": [
+     {
+      "id": 337,
+      "name": "Disney Plus",
+      "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+     },
      {
       "id": 257,
       "name": "fuboTV",
