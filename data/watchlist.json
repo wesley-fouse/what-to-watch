@@ -1,7 +1,7 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-12-02T06:53:50.413Z",
+ "updated": "2026-12-03T11:32:49.366Z",
  "count": 147,
  "films": [
   {
@@ -86,19 +86,9 @@
    "providers": {
     "stream": [
      {
-      "id": 583,
-      "name": "MGM+ Amazon Channel",
-      "logo": "/gk7O3l9qHttE9F3hgDNnhbhlOs7.png"
-     },
-     {
       "id": 2383,
       "name": "Philo",
       "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
-     },
-     {
-      "id": 34,
-      "name": "MGM Plus",
-      "logo": "/q63Uzpu7JAs566vA2G23Lk7LcID.png"
      }
     ],
     "free": [
@@ -585,13 +575,7 @@
       "logo": "/lgxDo2a3iGr617vm1rf0k5Hc8jz.png"
      }
     ],
-    "free": [
-     {
-      "id": 73,
-      "name": "Tubi TV",
-      "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
-     }
-    ],
+    "free": [],
     "rent": [
      {
       "id": 10,
@@ -1942,7 +1926,18 @@
    "rating": 6.8,
    "watchLink": "https://www.themoviedb.org/movie/72976-lincoln/watch?locale=US",
    "providers": {
-    "stream": [],
+    "stream": [
+     {
+      "id": 386,
+      "name": "Peacock Premium",
+      "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+     },
+     {
+      "id": 387,
+      "name": "Peacock Premium Plus",
+      "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+     }
+    ],
     "free": [],
     "rent": [
      {
@@ -2020,16 +2015,6 @@
    "providers": {
     "stream": [
      {
-      "id": 583,
-      "name": "MGM+ Amazon Channel",
-      "logo": "/gk7O3l9qHttE9F3hgDNnhbhlOs7.png"
-     },
-     {
-      "id": 2383,
-      "name": "Philo",
-      "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
-     },
-     {
       "id": 636,
       "name": "MGM Plus Roku Premium Channel",
       "logo": "/surh9i8VYeeq9186fKHnUg5Q5dg.png"
@@ -2040,7 +2025,13 @@
       "logo": "/q63Uzpu7JAs566vA2G23Lk7LcID.png"
      }
     ],
-    "free": [],
+    "free": [
+     {
+      "id": 212,
+      "name": "Hoopla",
+      "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+     }
+    ],
     "rent": [
      {
       "id": 10,
@@ -2121,12 +2112,28 @@
    "providers": {
     "stream": [
      {
+      "id": 8,
+      "name": "Netflix",
+      "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     },
+     {
       "id": 2528,
       "name": "YouTube TV",
       "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+     },
+     {
+      "id": 1796,
+      "name": "Netflix Standard with Ads",
+      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
      }
     ],
-    "free": [],
+    "free": [
+     {
+      "id": 235,
+      "name": "YouTube Free",
+      "logo": "/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
+     }
+    ],
     "rent": [
      {
       "id": 10,
@@ -2302,19 +2309,9 @@
    "providers": {
     "stream": [
      {
-      "id": 386,
-      "name": "Peacock Premium",
-      "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
-     },
-     {
       "id": 1855,
       "name": "Starz Apple TV channel",
       "logo": "/lgxDo2a3iGr617vm1rf0k5Hc8jz.png"
-     },
-     {
-      "id": 387,
-      "name": "Peacock Premium Plus",
-      "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
      }
     ],
     "free": [],
@@ -2775,7 +2772,18 @@
    "rating": 7.2,
    "watchLink": "https://www.themoviedb.org/movie/296098-bridge-of-spies/watch?locale=US",
    "providers": {
-    "stream": [],
+    "stream": [
+     {
+      "id": 2303,
+      "name": "Paramount Plus Premium",
+      "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+     },
+     {
+      "id": 2616,
+      "name": "Paramount Plus Essential",
+      "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
+     }
+    ],
     "free": [],
     "rent": [],
     "buy": [
@@ -3075,6 +3083,21 @@
       "id": 2383,
       "name": "Philo",
       "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+     },
+     {
+      "id": 1854,
+      "name": "AMC Plus Apple TV channel",
+      "logo": "/wLl5LRLVC6UOSaUlsmuzY0H9LS1.png"
+     },
+     {
+      "id": 528,
+      "name": "AMC+ Amazon Channel",
+      "logo": "/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png"
+     },
+     {
+      "id": 526,
+      "name": "AMC+",
+      "logo": "/wsCUflcmL4dCkzBUaGP8cj1cTkh.png"
      },
      {
       "id": 636,
@@ -3500,9 +3523,19 @@
       "logo": "/q63Uzpu7JAs566vA2G23Lk7LcID.png"
      },
      {
+      "id": 289,
+      "name": "Cinemax Amazon Channel",
+      "logo": "/vJBXVX2REOqNrWlwgnBuQX4pQK6.png"
+     },
+     {
       "id": 1899,
       "name": "HBO Max",
       "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     },
+     {
+      "id": 2061,
+      "name": "Cinemax Apple TV channel",
+      "logo": "/eArBCdklkA9DKiESboGkyv3rVQ7.png"
      }
     ],
     "free": [],
@@ -4003,13 +4036,7 @@
    "rating": 7.9,
    "watchLink": "https://www.themoviedb.org/movie/453-a-beautiful-mind/watch?locale=US",
    "providers": {
-    "stream": [
-     {
-      "id": 2668,
-      "name": "Wonder Project Amazon Channel",
-      "logo": "/q44PU5iFUrxhOLKW19BrPuEN6Go.png"
-     }
-    ],
+    "stream": [],
     "free": [],
     "rent": [
      {
@@ -4322,8 +4349,25 @@
    "rating": 7.6,
    "watchLink": "https://www.themoviedb.org/movie/616-the-last-samurai/watch?locale=US",
    "providers": {
-    "stream": [],
-    "free": [],
+    "stream": [
+     {
+      "id": 350,
+      "name": "Apple TV",
+      "logo": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
+     },
+     {
+      "id": 2243,
+      "name": "Apple TV Amazon Channel",
+      "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
+     }
+    ],
+    "free": [
+     {
+      "id": 457,
+      "name": "VIX ",
+      "logo": "/ieJ55scAVrvboTpeJcZa3JlLIrS.png"
+     }
+    ],
     "rent": [
      {
       "id": 10,
@@ -4410,6 +4454,11 @@
    "providers": {
     "stream": [
      {
+      "id": 8,
+      "name": "Netflix",
+      "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     },
+     {
       "id": 2303,
       "name": "Paramount Plus Premium",
       "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
@@ -4420,14 +4469,9 @@
       "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
      },
      {
-      "id": 582,
-      "name": "Paramount+ Amazon Channel",
-      "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
-     },
-     {
-      "id": 633,
-      "name": "Paramount+ Roku Premium Channel",
-      "logo": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
+      "id": 1796,
+      "name": "Netflix Standard with Ads",
+      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
      },
      {
       "id": 2745,
@@ -4435,7 +4479,13 @@
       "logo": "/uNyIRlzYb0Hf7Ix6Q3MKms0ERgA.png"
      }
     ],
-    "free": [],
+    "free": [
+     {
+      "id": 332,
+      "name": "Fandango at Home Free",
+      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     }
+    ],
     "rent": [
      {
       "id": 10,
@@ -4546,7 +4596,13 @@
       "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
      }
     ],
-    "free": [],
+    "free": [
+     {
+      "id": 191,
+      "name": "Kanopy",
+      "logo": "/cltb8XKan9ierp23ItPmCOcVLRa.png"
+     }
+    ],
     "rent": [
      {
       "id": 7,
@@ -5728,6 +5784,21 @@
       "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
      },
      {
+      "id": 363,
+      "name": "TNT",
+      "logo": "/6cgMswJ1yXtJLP1uJhM476h2WTH.png"
+     },
+     {
+      "id": 506,
+      "name": "TBS",
+      "logo": "/8MX4rbkjJUf2NMb2ZVwHq0IATJf.png"
+     },
+     {
+      "id": 507,
+      "name": "tru TV",
+      "logo": "/sksAwn7y5P55CNGZ2znVuwLNM8S.png"
+     },
+     {
       "id": 1899,
       "name": "HBO Max",
       "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
@@ -5819,7 +5890,18 @@
    "rating": 7.1,
    "watchLink": "https://www.themoviedb.org/movie/612-munich/watch?locale=US",
    "providers": {
-    "stream": [],
+    "stream": [
+     {
+      "id": 386,
+      "name": "Peacock Premium",
+      "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+     },
+     {
+      "id": 387,
+      "name": "Peacock Premium Plus",
+      "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+     }
+    ],
     "free": [],
     "rent": [
      {
@@ -5897,9 +5979,19 @@
    "providers": {
     "stream": [
      {
+      "id": 9,
+      "name": "Amazon Prime Video",
+      "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     },
+     {
       "id": 2785,
       "name": "JustWatch TV Plus",
       "logo": "/bSAgNVOaVZcmdts8TZSp0nYxsD3.png"
+     },
+     {
+      "id": 2100,
+      "name": "Amazon Prime Video with Ads",
+      "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
      }
     ],
     "free": [
@@ -5919,6 +6011,11 @@
       "logo": "/cltb8XKan9ierp23ItPmCOcVLRa.png"
      },
      {
+      "id": 212,
+      "name": "Hoopla",
+      "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+     },
+     {
       "id": 332,
       "name": "Fandango at Home Free",
       "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
@@ -5927,11 +6024,6 @@
       "id": 538,
       "name": "Plex",
       "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
-     },
-     {
-      "id": 2409,
-      "name": "Fawesome",
-      "logo": "/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
      },
      {
       "id": 1963,
@@ -6672,9 +6764,24 @@
       "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
      },
      {
+      "id": 212,
+      "name": "Hoopla",
+      "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+     },
+     {
+      "id": 332,
+      "name": "Fandango at Home Free",
+      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     },
+     {
       "id": 538,
       "name": "Plex",
       "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+     },
+     {
+      "id": 1963,
+      "name": "Xumo Play",
+      "logo": "/n6E9OeoQicCDd43PnLsMpVIVYFK.png"
      }
     ],
     "rent": [
@@ -6770,6 +6877,11 @@
       "id": 2445,
       "name": "MovieSphere+ Amazon Channel",
       "logo": "/9GQLqBo5obK0r3nhZl24BadRKPq.png"
+     },
+     {
+      "id": 2754,
+      "name": "Howdy Amazon Channel",
+      "logo": "/dI7GHS1st3jWH8eW21x5YnJdUFN.png"
      }
     ],
     "free": [
@@ -6879,13 +6991,7 @@
    "rating": 8.1,
    "watchLink": "https://www.themoviedb.org/movie/38-eternal-sunshine-of-the-spotless-mind/watch?locale=US",
    "providers": {
-    "stream": [
-     {
-      "id": 258,
-      "name": "Criterion Channel",
-      "logo": "/32XVilXkVbrwV96O3N5i0rtuyd6.png"
-     }
-    ],
+    "stream": [],
     "free": [],
     "rent": [
      {
@@ -6969,6 +7075,11 @@
    "providers": {
     "stream": [
      {
+      "id": 8,
+      "name": "Netflix",
+      "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     },
+     {
       "id": 337,
       "name": "Disney Plus",
       "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
@@ -6979,9 +7090,34 @@
       "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
      },
      {
+      "id": 386,
+      "name": "Peacock Premium",
+      "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+     },
+     {
+      "id": 2383,
+      "name": "Philo",
+      "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+     },
+     {
       "id": 2528,
       "name": "YouTube TV",
       "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+     },
+     {
+      "id": 80,
+      "name": "AMC",
+      "logo": "/4lMb5R5cpg7o2GZOxI7CgxoU9Jr.png"
+     },
+     {
+      "id": 1796,
+      "name": "Netflix Standard with Ads",
+      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+     },
+     {
+      "id": 387,
+      "name": "Peacock Premium Plus",
+      "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
      }
     ],
     "free": [],
@@ -7066,13 +7202,7 @@
       "logo": "/uNyIRlzYb0Hf7Ix6Q3MKms0ERgA.png"
      }
     ],
-    "free": [
-     {
-      "id": 73,
-      "name": "Tubi TV",
-      "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
-     }
-    ],
+    "free": [],
     "rent": [
      {
       "id": 10,
@@ -7456,11 +7586,6 @@
     ],
     "free": [
      {
-      "id": 207,
-      "name": "The Roku Channel",
-      "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
-     },
-     {
       "id": 191,
       "name": "Kanopy",
       "logo": "/cltb8XKan9ierp23ItPmCOcVLRa.png"
@@ -7474,11 +7599,6 @@
       "id": 332,
       "name": "Fandango at Home Free",
       "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
-     },
-     {
-      "id": 1963,
-      "name": "Xumo Play",
-      "logo": "/n6E9OeoQicCDd43PnLsMpVIVYFK.png"
      },
      {
       "id": 73,
@@ -7676,7 +7796,18 @@
    "rating": 8,
    "watchLink": "https://www.themoviedb.org/movie/10386-the-iron-giant/watch?locale=US",
    "providers": {
-    "stream": [],
+    "stream": [
+     {
+      "id": 1825,
+      "name": "HBO Max Amazon Channel",
+      "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+     },
+     {
+      "id": 1899,
+      "name": "HBO Max",
+      "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+     }
+    ],
     "free": [],
     "rent": [
      {
@@ -7833,11 +7964,6 @@
    "watchLink": "https://www.themoviedb.org/movie/10377-my-cousin-vinny/watch?locale=US",
    "providers": {
     "stream": [
-     {
-      "id": 2383,
-      "name": "Philo",
-      "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
-     },
      {
       "id": 2528,
       "name": "YouTube TV",
@@ -8102,7 +8228,18 @@
    "rating": 7.4,
    "watchLink": "https://www.themoviedb.org/movie/8741-the-thin-red-line/watch?locale=US",
    "providers": {
-    "stream": [],
+    "stream": [
+     {
+      "id": 9,
+      "name": "Amazon Prime Video",
+      "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     },
+     {
+      "id": 2100,
+      "name": "Amazon Prime Video with Ads",
+      "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     }
+    ],
     "free": [
      {
       "id": 332,
@@ -8751,6 +8888,16 @@
       "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
      },
      {
+      "id": 212,
+      "name": "Hoopla",
+      "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+     },
+     {
+      "id": 332,
+      "name": "Fandango at Home Free",
+      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     },
+     {
       "id": 235,
       "name": "YouTube Free",
       "logo": "/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
@@ -8920,18 +9067,7 @@
    "rating": 7,
    "watchLink": "https://www.themoviedb.org/movie/501907-a-beautiful-day-in-the-neighborhood/watch?locale=US",
    "providers": {
-    "stream": [
-     {
-      "id": 386,
-      "name": "Peacock Premium",
-      "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
-     },
-     {
-      "id": 387,
-      "name": "Peacock Premium Plus",
-      "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
-     }
-    ],
+    "stream": [],
     "free": [
      {
       "id": 235,
@@ -9030,19 +9166,9 @@
       "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
      },
      {
-      "id": 289,
-      "name": "Cinemax Amazon Channel",
-      "logo": "/vJBXVX2REOqNrWlwgnBuQX4pQK6.png"
-     },
-     {
       "id": 1899,
       "name": "HBO Max",
       "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
-     },
-     {
-      "id": 2061,
-      "name": "Cinemax Apple TV channel",
-      "logo": "/eArBCdklkA9DKiESboGkyv3rVQ7.png"
      }
     ],
     "free": [],
@@ -9117,7 +9243,7 @@
    ],
    "overview": "In an American desert town circa 1955, the itinerary of a Junior Stargazer/Space Cadet convention is spectacularly disrupted by world-changing events.",
    "poster": "/hfo7pvL9Fys7rocfL4VOzw9qDEQ.jpg",
-   "rating": 6.5,
+   "rating": 6.4,
    "watchLink": "https://www.themoviedb.org/movie/747188-asteroid-city/watch?locale=US",
    "providers": {
     "stream": [
@@ -9366,11 +9492,6 @@
       "id": 34,
       "name": "MGM Plus",
       "logo": "/q63Uzpu7JAs566vA2G23Lk7LcID.png"
-     },
-     {
-      "id": 361,
-      "name": "TCM",
-      "logo": "/7LA3wg2A01nyV3PCLN01WNOVhcT.png"
      }
     ],
     "free": [
@@ -9482,11 +9603,6 @@
    "providers": {
     "stream": [
      {
-      "id": 350,
-      "name": "Apple TV",
-      "logo": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
-     },
-     {
       "id": 2303,
       "name": "Paramount Plus Premium",
       "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
@@ -9505,11 +9621,6 @@
       "id": 633,
       "name": "Paramount+ Roku Premium Channel",
       "logo": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
-     },
-     {
-      "id": 2243,
-      "name": "Apple TV Amazon Channel",
-      "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
      }
     ],
     "free": [
@@ -9522,6 +9633,11 @@
       "id": 212,
       "name": "Hoopla",
       "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+     },
+     {
+      "id": 332,
+      "name": "Fandango at Home Free",
+      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
      }
     ],
     "rent": [
@@ -9797,9 +9913,19 @@
    "providers": {
     "stream": [
      {
+      "id": 9,
+      "name": "Amazon Prime Video",
+      "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     },
+     {
       "id": 2358,
       "name": "Lionsgate+ Amazon Channel",
       "logo": "/1356slxu4QrHOMrEVDKHJXRo5sW.png"
+     },
+     {
+      "id": 2100,
+      "name": "Amazon Prime Video with Ads",
+      "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
      }
     ],
     "free": [],
@@ -10520,9 +10646,19 @@
    "providers": {
     "stream": [
      {
+      "id": 9,
+      "name": "Amazon Prime Video",
+      "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     },
+     {
       "id": 2785,
       "name": "JustWatch TV Plus",
       "logo": "/bSAgNVOaVZcmdts8TZSp0nYxsD3.png"
+     },
+     {
+      "id": 2100,
+      "name": "Amazon Prime Video with Ads",
+      "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
      }
     ],
     "free": [
@@ -10540,6 +10676,11 @@
       "id": 191,
       "name": "Kanopy",
       "logo": "/cltb8XKan9ierp23ItPmCOcVLRa.png"
+     },
+     {
+      "id": 212,
+      "name": "Hoopla",
+      "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
      },
      {
       "id": 332,
@@ -11247,7 +11388,13 @@
    "watchLink": "https://www.themoviedb.org/movie/64690-drive/watch?locale=US",
    "providers": {
     "stream": [],
-    "free": [],
+    "free": [
+     {
+      "id": 1963,
+      "name": "Xumo Play",
+      "logo": "/n6E9OeoQicCDd43PnLsMpVIVYFK.png"
+     }
+    ],
     "rent": [
      {
       "id": 10,
@@ -11465,6 +11612,11 @@
       "id": 2528,
       "name": "YouTube TV",
       "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+     },
+     {
+      "id": 123,
+      "name": "FXNow",
+      "logo": "/a7ZF6Ng3d6KDMylLUMH1OjAeTqW.png"
      },
      {
       "id": 80,
@@ -11738,6 +11890,11 @@
       "logo": "/cltb8XKan9ierp23ItPmCOcVLRa.png"
      },
      {
+      "id": 212,
+      "name": "Hoopla",
+      "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+     },
+     {
       "id": 73,
       "name": "Tubi TV",
       "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
@@ -11826,6 +11983,11 @@
    "providers": {
     "stream": [
      {
+      "id": 8,
+      "name": "Netflix",
+      "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+     },
+     {
       "id": 2303,
       "name": "Paramount Plus Premium",
       "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
@@ -11834,16 +11996,6 @@
       "id": 2616,
       "name": "Paramount Plus Essential",
       "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
-     },
-     {
-      "id": 2383,
-      "name": "Philo",
-      "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
-     },
-     {
-      "id": 582,
-      "name": "Paramount+ Amazon Channel",
-      "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
      },
      {
       "id": 2528,
@@ -11856,9 +12008,9 @@
       "logo": "/kB58rlVFpLTxMl1L9F0OKc82ulG.png"
      },
      {
-      "id": 2745,
-      "name": "Sony Pictures Core Amazon Channel",
-      "logo": "/uNyIRlzYb0Hf7Ix6Q3MKms0ERgA.png"
+      "id": 1796,
+      "name": "Netflix Standard with Ads",
+      "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
      }
     ],
     "free": [
@@ -11959,11 +12111,6 @@
       "logo": "/wLl5LRLVC6UOSaUlsmuzY0H9LS1.png"
      },
      {
-      "id": 528,
-      "name": "AMC+ Amazon Channel",
-      "logo": "/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png"
-     },
-     {
       "id": 526,
       "name": "AMC+",
       "logo": "/wsCUflcmL4dCkzBUaGP8cj1cTkh.png"
@@ -12062,11 +12209,6 @@
    "providers": {
     "stream": [
      {
-      "id": 361,
-      "name": "TCM",
-      "logo": "/7LA3wg2A01nyV3PCLN01WNOVhcT.png"
-     },
-     {
       "id": 2745,
       "name": "Sony Pictures Core Amazon Channel",
       "logo": "/uNyIRlzYb0Hf7Ix6Q3MKms0ERgA.png"
@@ -12162,7 +12304,13 @@
    "rating": 7.9,
    "watchLink": "https://www.themoviedb.org/movie/1402-the-pursuit-of-happyness/watch?locale=US",
    "providers": {
-    "stream": [],
+    "stream": [
+     {
+      "id": 2745,
+      "name": "Sony Pictures Core Amazon Channel",
+      "logo": "/uNyIRlzYb0Hf7Ix6Q3MKms0ERgA.png"
+     }
+    ],
     "free": [
      {
       "id": 235,
@@ -12262,11 +12410,6 @@
    "providers": {
     "stream": [
      {
-      "id": 350,
-      "name": "Apple TV",
-      "logo": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
-     },
-     {
       "id": 2303,
       "name": "Paramount Plus Premium",
       "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
@@ -12277,24 +12420,9 @@
       "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
      },
      {
-      "id": 2383,
-      "name": "Philo",
-      "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
-     },
-     {
-      "id": 1854,
-      "name": "AMC Plus Apple TV channel",
-      "logo": "/wLl5LRLVC6UOSaUlsmuzY0H9LS1.png"
-     },
-     {
       "id": 582,
       "name": "Paramount+ Amazon Channel",
       "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
-     },
-     {
-      "id": 528,
-      "name": "AMC+ Amazon Channel",
-      "logo": "/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png"
      },
      {
       "id": 526,
@@ -12310,11 +12438,6 @@
       "id": 80,
       "name": "AMC",
       "logo": "/4lMb5R5cpg7o2GZOxI7CgxoU9Jr.png"
-     },
-     {
-      "id": 2243,
-      "name": "Apple TV Amazon Channel",
-      "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
      }
     ],
     "free": [
@@ -12508,9 +12631,19 @@
    "providers": {
     "stream": [
      {
+      "id": 583,
+      "name": "MGM+ Amazon Channel",
+      "logo": "/gk7O3l9qHttE9F3hgDNnhbhlOs7.png"
+     },
+     {
       "id": 2616,
       "name": "Paramount Plus Essential",
       "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
+     },
+     {
+      "id": 2383,
+      "name": "Philo",
+      "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
      },
      {
       "id": 636,
@@ -12626,9 +12759,24 @@
       "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
      },
      {
+      "id": 2303,
+      "name": "Paramount Plus Premium",
+      "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+     },
+     {
+      "id": 2616,
+      "name": "Paramount Plus Essential",
+      "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
+     },
+     {
       "id": 386,
       "name": "Peacock Premium",
       "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+     },
+     {
+      "id": 582,
+      "name": "Paramount+ Amazon Channel",
+      "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
      },
      {
       "id": 387,
@@ -12737,7 +12885,13 @@
    "rating": 8,
    "watchLink": "https://www.themoviedb.org/movie/120467-the-grand-budapest-hotel/watch?locale=US",
    "providers": {
-    "stream": [],
+    "stream": [
+     {
+      "id": 15,
+      "name": "Hulu",
+      "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     }
+    ],
     "free": [],
     "rent": [
      {
@@ -12928,9 +13082,14 @@
    "providers": {
     "stream": [
      {
-      "id": 2383,
-      "name": "Philo",
-      "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+      "id": 15,
+      "name": "Hulu",
+      "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+     },
+     {
+      "id": 2668,
+      "name": "Wonder Project Amazon Channel",
+      "logo": "/q44PU5iFUrxhOLKW19BrPuEN6Go.png"
      }
     ],
     "free": [],
