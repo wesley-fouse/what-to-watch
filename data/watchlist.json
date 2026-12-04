@@ -1,7 +1,7 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-12-03T11:32:49.366Z",
+ "updated": "2026-12-04T17:55:49.979Z",
  "count": 147,
  "films": [
   {
@@ -84,13 +84,7 @@
    "rating": 6.7,
    "watchLink": "https://www.themoviedb.org/movie/2924-backdraft/watch?locale=US",
    "providers": {
-    "stream": [
-     {
-      "id": 2383,
-      "name": "Philo",
-      "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
-     }
-    ],
+    "stream": [],
     "free": [
      {
       "id": 235,
@@ -2013,19 +2007,13 @@
    "rating": 7.5,
    "watchLink": "https://www.themoviedb.org/movie/16642-days-of-heaven/watch?locale=US",
    "providers": {
-    "stream": [
-     {
-      "id": 636,
-      "name": "MGM Plus Roku Premium Channel",
-      "logo": "/surh9i8VYeeq9186fKHnUg5Q5dg.png"
-     },
-     {
-      "id": 34,
-      "name": "MGM Plus",
-      "logo": "/q63Uzpu7JAs566vA2G23Lk7LcID.png"
-     }
-    ],
+    "stream": [],
     "free": [
+     {
+      "id": 191,
+      "name": "Kanopy",
+      "logo": "/cltb8XKan9ierp23ItPmCOcVLRa.png"
+     },
      {
       "id": 212,
       "name": "Hoopla",
@@ -2818,6 +2806,11 @@
       "id": 337,
       "name": "Disney Plus",
       "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
+     },
+     {
+      "id": 257,
+      "name": "fuboTV",
+      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
      },
      {
       "id": 2528,
@@ -4459,11 +4452,6 @@
       "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
      },
      {
-      "id": 2303,
-      "name": "Paramount Plus Premium",
-      "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
-     },
-     {
       "id": 2616,
       "name": "Paramount Plus Essential",
       "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
@@ -5769,11 +5757,6 @@
    "providers": {
     "stream": [
      {
-      "id": 257,
-      "name": "fuboTV",
-      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
-     },
-     {
       "id": 1825,
       "name": "HBO Max Amazon Channel",
       "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
@@ -6024,6 +6007,11 @@
       "id": 538,
       "name": "Plex",
       "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+     },
+     {
+      "id": 2409,
+      "name": "Fawesome",
+      "logo": "/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
      },
      {
       "id": 1963,
@@ -6452,6 +6440,11 @@
       "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
      },
      {
+      "id": 34,
+      "name": "MGM Plus",
+      "logo": "/q63Uzpu7JAs566vA2G23Lk7LcID.png"
+     },
+     {
       "id": 633,
       "name": "Paramount+ Roku Premium Channel",
       "logo": "/tnZCMxbcKdxuVmjxefyXCaip7q3.png"
@@ -6764,6 +6757,11 @@
       "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
      },
      {
+      "id": 191,
+      "name": "Kanopy",
+      "logo": "/cltb8XKan9ierp23ItPmCOcVLRa.png"
+     },
+     {
       "id": 212,
       "name": "Hoopla",
       "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
@@ -6782,6 +6780,11 @@
       "id": 1963,
       "name": "Xumo Play",
       "logo": "/n6E9OeoQicCDd43PnLsMpVIVYFK.png"
+     },
+     {
+      "id": 73,
+      "name": "Tubi TV",
+      "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
      }
     ],
     "rent": [
@@ -7968,11 +7971,6 @@
       "id": 2528,
       "name": "YouTube TV",
       "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
-     },
-     {
-      "id": 80,
-      "name": "AMC",
-      "logo": "/4lMb5R5cpg7o2GZOxI7CgxoU9Jr.png"
      }
     ],
     "free": [],
@@ -8240,13 +8238,7 @@
       "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
      }
     ],
-    "free": [
-     {
-      "id": 332,
-      "name": "Fandango at Home Free",
-      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
-     }
-    ],
+    "free": [],
     "rent": [
      {
       "id": 10,
@@ -8329,7 +8321,13 @@
       "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
      }
     ],
-    "free": [],
+    "free": [
+     {
+      "id": 73,
+      "name": "Tubi TV",
+      "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+     }
+    ],
     "rent": [
      {
       "id": 10,
@@ -8410,11 +8408,6 @@
       "id": 337,
       "name": "Disney Plus",
       "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-     },
-     {
-      "id": 15,
-      "name": "Hulu",
-      "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
      },
      {
       "id": 257,
@@ -8888,6 +8881,11 @@
       "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
      },
      {
+      "id": 191,
+      "name": "Kanopy",
+      "logo": "/cltb8XKan9ierp23ItPmCOcVLRa.png"
+     },
+     {
       "id": 212,
       "name": "Hoopla",
       "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
@@ -8906,6 +8904,16 @@
       "id": 538,
       "name": "Plex",
       "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+     },
+     {
+      "id": 1963,
+      "name": "Xumo Play",
+      "logo": "/n6E9OeoQicCDd43PnLsMpVIVYFK.png"
+     },
+     {
+      "id": 73,
+      "name": "Tubi TV",
+      "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
      }
     ],
     "rent": [
@@ -9730,7 +9738,13 @@
    "rating": 6.8,
    "watchLink": "https://www.themoviedb.org/movie/11774-lemony-snicket-s-a-series-of-unfortunate-events/watch?locale=US",
    "providers": {
-    "stream": [],
+    "stream": [
+     {
+      "id": 34,
+      "name": "MGM Plus",
+      "logo": "/q63Uzpu7JAs566vA2G23Lk7LcID.png"
+     }
+    ],
     "free": [
      {
       "id": 191,
@@ -10876,6 +10890,11 @@
       "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
      },
      {
+      "id": 34,
+      "name": "MGM Plus",
+      "logo": "/q63Uzpu7JAs566vA2G23Lk7LcID.png"
+     },
+     {
       "id": 1796,
       "name": "Netflix Standard with Ads",
       "logo": "/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
@@ -11604,6 +11623,11 @@
       "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
      },
      {
+      "id": 257,
+      "name": "fuboTV",
+      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+     },
+     {
       "id": 2383,
       "name": "Philo",
       "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
@@ -11617,11 +11641,6 @@
       "id": 123,
       "name": "FXNow",
       "logo": "/a7ZF6Ng3d6KDMylLUMH1OjAeTqW.png"
-     },
-     {
-      "id": 80,
-      "name": "AMC",
-      "logo": "/4lMb5R5cpg7o2GZOxI7CgxoU9Jr.png"
      },
      {
       "id": 2100,
@@ -11783,13 +11802,7 @@
    "watchLink": "https://www.themoviedb.org/movie/1422-the-departed/watch?locale=US",
    "providers": {
     "stream": [],
-    "free": [
-     {
-      "id": 332,
-      "name": "Fandango at Home Free",
-      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
-     }
-    ],
+    "free": [],
     "rent": [
      {
       "id": 10,
@@ -11884,11 +11897,6 @@
      }
     ],
     "free": [
-     {
-      "id": 191,
-      "name": "Kanopy",
-      "logo": "/cltb8XKan9ierp23ItPmCOcVLRa.png"
-     },
      {
       "id": 212,
       "name": "Hoopla",
@@ -11986,11 +11994,6 @@
       "id": 8,
       "name": "Netflix",
       "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-     },
-     {
-      "id": 2303,
-      "name": "Paramount Plus Premium",
-      "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
      },
      {
       "id": 2616,
@@ -12105,16 +12108,6 @@
    "watchLink": "https://www.themoviedb.org/movie/2108-the-breakfast-club/watch?locale=US",
    "providers": {
     "stream": [
-     {
-      "id": 1854,
-      "name": "AMC Plus Apple TV channel",
-      "logo": "/wLl5LRLVC6UOSaUlsmuzY0H9LS1.png"
-     },
-     {
-      "id": 526,
-      "name": "AMC+",
-      "logo": "/wsCUflcmL4dCkzBUaGP8cj1cTkh.png"
-     },
      {
       "id": 2528,
       "name": "YouTube TV",
@@ -12410,6 +12403,11 @@
    "providers": {
     "stream": [
      {
+      "id": 257,
+      "name": "fuboTV",
+      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+     },
+     {
       "id": 2303,
       "name": "Paramount Plus Premium",
       "logo": "/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
@@ -12425,22 +12423,17 @@
       "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
      },
      {
-      "id": 526,
-      "name": "AMC+",
-      "logo": "/wsCUflcmL4dCkzBUaGP8cj1cTkh.png"
-     },
-     {
       "id": 2528,
       "name": "YouTube TV",
       "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
-     },
-     {
-      "id": 80,
-      "name": "AMC",
-      "logo": "/4lMb5R5cpg7o2GZOxI7CgxoU9Jr.png"
      }
     ],
     "free": [
+     {
+      "id": 191,
+      "name": "Kanopy",
+      "logo": "/cltb8XKan9ierp23ItPmCOcVLRa.png"
+     },
      {
       "id": 235,
       "name": "YouTube Free",
@@ -12631,6 +12624,11 @@
    "providers": {
     "stream": [
      {
+      "id": 257,
+      "name": "fuboTV",
+      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+     },
+     {
       "id": 583,
       "name": "MGM+ Amazon Channel",
       "logo": "/gk7O3l9qHttE9F3hgDNnhbhlOs7.png"
@@ -12658,19 +12656,9 @@
     ],
     "free": [
      {
-      "id": 191,
-      "name": "Kanopy",
-      "logo": "/cltb8XKan9ierp23ItPmCOcVLRa.png"
-     },
-     {
       "id": 235,
       "name": "YouTube Free",
       "logo": "/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
-     },
-     {
-      "id": 2409,
-      "name": "Fawesome",
-      "logo": "/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
      }
     ],
     "rent": [
@@ -12785,6 +12773,11 @@
      }
     ],
     "free": [
+     {
+      "id": 207,
+      "name": "The Roku Channel",
+      "logo": "/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+     },
      {
       "id": 191,
       "name": "Kanopy",
