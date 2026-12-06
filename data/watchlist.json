@@ -1,7 +1,7 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-12-05T17:57:09.750Z",
+ "updated": "2026-12-06T17:51:24.692Z",
  "count": 147,
  "films": [
   {
@@ -1611,7 +1611,7 @@
    "idv": 2,
    "title": "The Darjeeling Limited",
    "year": 2007,
-   "runtime": 91,
+   "runtime": 92,
    "genres": [
     "Adventure",
     "Drama",
@@ -7658,11 +7658,6 @@
       "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
      },
      {
-      "id": 235,
-      "name": "YouTube Free",
-      "logo": "/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
-     },
-     {
       "id": 538,
       "name": "Plex",
       "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
@@ -10247,7 +10242,13 @@
    "rating": 6.5,
    "watchLink": "https://www.themoviedb.org/movie/9664-flyboys/watch?locale=US",
    "providers": {
-    "stream": [],
+    "stream": [
+     {
+      "id": 257,
+      "name": "fuboTV",
+      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+     }
+    ],
     "free": [
      {
       "id": 2383,
@@ -12324,6 +12325,11 @@
       "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
      },
      {
+      "id": 2383,
+      "name": "Philo",
+      "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+     },
+     {
       "id": 582,
       "name": "Paramount+ Amazon Channel",
       "logo": "/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
@@ -12682,6 +12688,11 @@
       "id": 439,
       "name": "Shout! Factory TV",
       "logo": "/ezTLm8lPMse9QRKTYInPOBD2jUM.png"
+     },
+     {
+      "id": 235,
+      "name": "YouTube Free",
+      "logo": "/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
      },
      {
       "id": 538,
