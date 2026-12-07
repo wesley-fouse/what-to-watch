@@ -1,7 +1,7 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-12-06T17:51:24.692Z",
+ "updated": "2026-12-07T22:50:50.426Z",
  "count": 147,
  "films": [
   {
@@ -18,7 +18,7 @@
    ],
    "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
    "poster": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-   "rating": 8.4,
+   "rating": 8.3,
    "watchLink": "https://www.themoviedb.org/movie/1765072-you-can-see-everything/watch?locale=US",
    "providers": {
     "stream": [],
@@ -1849,11 +1849,6 @@
       "id": 192,
       "name": "YouTube",
       "logo": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png"
-     },
-     {
-      "id": 7,
-      "name": "Fandango At Home",
-      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
      }
     ],
     "buy": [
@@ -1876,11 +1871,6 @@
       "id": 192,
       "name": "YouTube",
       "logo": "/5Maob4o5w8oZnNeYpCDyVFD3M7X.png"
-     },
-     {
-      "id": 7,
-      "name": "Fandango At Home",
-      "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
      }
     ]
    }
@@ -3043,11 +3033,6 @@
       "id": 2383,
       "name": "Philo",
       "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
-     },
-     {
-      "id": 1854,
-      "name": "AMC Plus Apple TV channel",
-      "logo": "/wLl5LRLVC6UOSaUlsmuzY0H9LS1.png"
      },
      {
       "id": 528,
@@ -5374,7 +5359,7 @@
     "History"
    ],
    "overview": "The feel-good story of Michael 'Eddie' Edwards, an unlikely but courageous British ski-jumper who never stopped believing in himself—even as an entire nation was counting him out. With the help of a rebellious and charismatic coach, Eddie takes on the establishment and wins the hearts of sports fans around the world by making an improbable and historic showing at the 1988 Calgary Winter Olympics.",
-   "poster": "/r562gvTRVHnDSvG7MrKHEECSn1V.jpg",
+   "poster": "/lNgHj8usapFzXu3WrKQ5EDHxZcx.jpg",
    "rating": 7.2,
    "watchLink": "https://www.themoviedb.org/movie/319888-eddie-the-eagle/watch?locale=US",
    "providers": {
@@ -6061,6 +6046,11 @@
    "watchLink": "https://www.themoviedb.org/movie/18533-bronson/watch?locale=US",
    "providers": {
     "stream": [
+     {
+      "id": 2785,
+      "name": "JustWatch TV Plus",
+      "logo": "/bSAgNVOaVZcmdts8TZSp0nYxsD3.png"
+     },
      {
       "id": 386,
       "name": "Peacock Premium",
@@ -11330,7 +11320,13 @@
    "rating": 7.6,
    "watchLink": "https://www.themoviedb.org/movie/64690-drive/watch?locale=US",
    "providers": {
-    "stream": [],
+    "stream": [
+     {
+      "id": 532,
+      "name": "aha",
+      "logo": "/i8cMQ9Hw8oDcOO4rV6GYlO7VBDH.png"
+     }
+    ],
     "free": [
      {
       "id": 1963,
@@ -11429,6 +11425,11 @@
    "watchLink": "https://www.themoviedb.org/movie/120-the-lord-of-the-rings-the-fellowship-of-the-ring/watch?locale=US",
    "providers": {
     "stream": [
+     {
+      "id": 257,
+      "name": "fuboTV",
+      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+     },
      {
       "id": 1825,
       "name": "HBO Max Amazon Channel",
@@ -11923,11 +11924,6 @@
       "id": 2528,
       "name": "YouTube TV",
       "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
-     },
-     {
-      "id": 397,
-      "name": "BBC America",
-      "logo": "/kB58rlVFpLTxMl1L9F0OKc82ulG.png"
      },
      {
       "id": 1796,
@@ -13077,11 +13073,6 @@
       "id": 2785,
       "name": "JustWatch TV Plus",
       "logo": "/bSAgNVOaVZcmdts8TZSp0nYxsD3.png"
-     },
-     {
-      "id": 2383,
-      "name": "Philo",
-      "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
      },
      {
       "id": 2736,
