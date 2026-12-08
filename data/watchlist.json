@@ -1,7 +1,7 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-12-07T22:50:50.426Z",
+ "updated": "2026-12-08T21:21:38.422Z",
  "count": 147,
  "films": [
   {
@@ -3033,6 +3033,11 @@
       "id": 2383,
       "name": "Philo",
       "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+     },
+     {
+      "id": 1854,
+      "name": "AMC Plus Apple TV channel",
+      "logo": "/wLl5LRLVC6UOSaUlsmuzY0H9LS1.png"
      },
      {
       "id": 528,
@@ -7548,6 +7553,11 @@
       "id": 332,
       "name": "Fandango at Home Free",
       "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     },
+     {
+      "id": 1963,
+      "name": "Xumo Play",
+      "logo": "/n6E9OeoQicCDd43PnLsMpVIVYFK.png"
      },
      {
       "id": 73,
