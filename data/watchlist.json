@@ -1,7 +1,7 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-12-11T02:36:38.961Z",
+ "updated": "2026-12-12T02:27:45.779Z",
  "count": 146,
  "films": [
   {
@@ -110,7 +110,7 @@
     "Documentary"
    ],
    "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-   "poster": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+   "poster": "/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
    "rating": 8.3,
    "watchLink": "https://www.themoviedb.org/movie/1765072-you-can-see-everything/watch?locale=US",
    "providers": {
@@ -7644,6 +7644,11 @@
       "id": 2358,
       "name": "Lionsgate+ Amazon Channel",
       "logo": "/1356slxu4QrHOMrEVDKHJXRo5sW.png"
+     },
+     {
+      "id": 2754,
+      "name": "Howdy Amazon Channel",
+      "logo": "/dI7GHS1st3jWH8eW21x5YnJdUFN.png"
      }
     ],
     "free": [
@@ -7837,7 +7842,7 @@
     "Drama"
    ],
    "overview": "A petty criminal fakes insanity to serve his sentence in a mental ward rather than prison. He soon finds himself as a leader to the other patients—and an enemy to the cruel, domineering nurse who runs the ward.",
-   "poster": "/plsE0GBF4iZbmdnadWiomZLsy87.jpg",
+   "poster": "/am75OoJrAkhtWQDrVYCSXUyHWd5.jpg",
    "rating": 8.4,
    "watchLink": "https://www.themoviedb.org/movie/510-one-flew-over-the-cuckoo-s-nest/watch?locale=US",
    "providers": {
@@ -11367,11 +11372,6 @@
    "watchLink": "https://www.themoviedb.org/movie/120-the-lord-of-the-rings-the-fellowship-of-the-ring/watch?locale=US",
    "providers": {
     "stream": [
-     {
-      "id": 257,
-      "name": "fuboTV",
-      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
-     },
      {
       "id": 1825,
       "name": "HBO Max Amazon Channel",
