@@ -1,7 +1,7 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-12-12T02:27:45.779Z",
+ "updated": "2026-12-13T01:09:24.947Z",
  "count": 146,
  "films": [
   {
@@ -9938,11 +9938,6 @@
       "id": 7,
       "name": "Fandango At Home",
       "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
-     },
-     {
-      "id": 331,
-      "name": "FlixFling",
-      "logo": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png"
      }
     ],
     "buy": [
@@ -10037,11 +10032,6 @@
       "id": 7,
       "name": "Fandango At Home",
       "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
-     },
-     {
-      "id": 331,
-      "name": "FlixFling",
-      "logo": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png"
      }
     ],
     "buy": [
@@ -10130,11 +10120,6 @@
       "id": 7,
       "name": "Fandango At Home",
       "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
-     },
-     {
-      "id": 331,
-      "name": "FlixFling",
-      "logo": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png"
      }
     ],
     "buy": [
@@ -11178,6 +11163,11 @@
       "id": 2100,
       "name": "Amazon Prime Video with Ads",
       "logo": "/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+     },
+     {
+      "id": 387,
+      "name": "Peacock Premium Plus",
+      "logo": "/yrEwyMzEKdqAoGhaWUARtIxByol.png"
      }
     ],
     "free": [
@@ -12904,6 +12894,21 @@
       "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
      },
      {
+      "id": 363,
+      "name": "TNT",
+      "logo": "/6cgMswJ1yXtJLP1uJhM476h2WTH.png"
+     },
+     {
+      "id": 506,
+      "name": "TBS",
+      "logo": "/8MX4rbkjJUf2NMb2ZVwHq0IATJf.png"
+     },
+     {
+      "id": 507,
+      "name": "tru TV",
+      "logo": "/sksAwn7y5P55CNGZ2znVuwLNM8S.png"
+     },
+     {
       "id": 2668,
       "name": "Wonder Project Amazon Channel",
       "logo": "/q44PU5iFUrxhOLKW19BrPuEN6Go.png"
@@ -13637,7 +13642,7 @@
     "Adventure"
    ],
    "overview": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family.",
-   "poster": "/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
+   "poster": "/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
    "rating": 8.5,
    "watchLink": "https://www.themoviedb.org/movie/129-qian-to-qian-xun-no-shen-yin-shi/watch?locale=US",
    "providers": {
