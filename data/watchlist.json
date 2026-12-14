@@ -1,7 +1,7 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-12-13T01:09:24.947Z",
+ "updated": "2026-12-14T00:52:52.217Z",
  "count": 146,
  "films": [
   {
@@ -3273,6 +3273,11 @@
       "id": 2616,
       "name": "Paramount Plus Essential",
       "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
+     },
+     {
+      "id": 2383,
+      "name": "Philo",
+      "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
      },
      {
       "id": 582,
@@ -11153,6 +11158,11 @@
       "id": 9,
       "name": "Amazon Prime Video",
       "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     },
+     {
+      "id": 386,
+      "name": "Peacock Premium",
+      "logo": "/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
      },
      {
       "id": 1956,
