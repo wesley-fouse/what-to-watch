@@ -1,7 +1,7 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-12-14T00:52:52.217Z",
+ "updated": "2026-12-15T06:36:50.894Z",
  "count": 146,
  "films": [
   {
@@ -131,11 +131,6 @@
       "id": 7,
       "name": "Fandango At Home",
       "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
-     },
-     {
-      "id": 538,
-      "name": "Plex",
-      "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
      }
     ],
     "buy": [
@@ -3273,11 +3268,6 @@
       "id": 2616,
       "name": "Paramount Plus Essential",
       "logo": "/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
-     },
-     {
-      "id": 2383,
-      "name": "Philo",
-      "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
      },
      {
       "id": 582,
@@ -10175,7 +10165,13 @@
    "rating": 6.5,
    "watchLink": "https://www.themoviedb.org/movie/9664-flyboys/watch?locale=US",
    "providers": {
-    "stream": [],
+    "stream": [
+     {
+      "id": 257,
+      "name": "fuboTV",
+      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+     }
+    ],
     "free": [
      {
       "id": 2383,
@@ -12904,6 +12900,11 @@
       "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
      },
      {
+      "id": 2383,
+      "name": "Philo",
+      "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+     },
+     {
       "id": 363,
       "name": "TNT",
       "logo": "/6cgMswJ1yXtJLP1uJhM476h2WTH.png"
@@ -13652,7 +13653,7 @@
     "Adventure"
    ],
    "overview": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family.",
-   "poster": "/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
+   "poster": "/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
    "rating": 8.5,
    "watchLink": "https://www.themoviedb.org/movie/129-qian-to-qian-xun-no-shen-yin-shi/watch?locale=US",
    "providers": {
