@@ -1,7 +1,7 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-12-16T04:18:31.689Z",
+ "updated": "2026-12-16T19:26:35.384Z",
  "count": 146,
  "films": [
   {
@@ -10165,13 +10165,7 @@
    "rating": 6.5,
    "watchLink": "https://www.themoviedb.org/movie/9664-flyboys/watch?locale=US",
    "providers": {
-    "stream": [
-     {
-      "id": 257,
-      "name": "fuboTV",
-      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
-     }
-    ],
+    "stream": [],
     "free": [
      {
       "id": 2383,
