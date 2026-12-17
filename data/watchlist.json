@@ -1,7 +1,7 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-12-16T19:26:35.384Z",
+ "updated": "2026-12-17T15:48:12.557Z",
  "count": 146,
  "films": [
   {
@@ -1153,11 +1153,6 @@
    "providers": {
     "stream": [
      {
-      "id": 337,
-      "name": "Disney Plus",
-      "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-     },
-     {
       "id": 15,
       "name": "Hulu",
       "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
@@ -1239,11 +1234,6 @@
    "watchLink": "https://www.themoviedb.org/movie/674324-the-banshees-of-inisherin/watch?locale=US",
    "providers": {
     "stream": [
-     {
-      "id": 337,
-      "name": "Disney Plus",
-      "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-     },
      {
       "id": 15,
       "name": "Hulu",
@@ -1740,13 +1730,7 @@
    "rating": 7.1,
    "watchLink": "https://www.themoviedb.org/movie/1495-kingdom-of-heaven/watch?locale=US",
    "providers": {
-    "stream": [
-     {
-      "id": 337,
-      "name": "Disney Plus",
-      "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-     }
-    ],
+    "stream": [],
     "free": [],
     "rent": [
      {
@@ -2094,6 +2078,11 @@
      }
     ],
     "free": [
+     {
+      "id": 457,
+      "name": "VIX ",
+      "logo": "/ieJ55scAVrvboTpeJcZa3JlLIrS.png"
+     },
      {
       "id": 235,
       "name": "YouTube Free",
@@ -2775,11 +2764,6 @@
    "providers": {
     "stream": [
      {
-      "id": 337,
-      "name": "Disney Plus",
-      "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-     },
-     {
       "id": 2528,
       "name": "YouTube TV",
       "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
@@ -3364,13 +3348,7 @@
    "rating": 6.9,
    "watchLink": "https://www.themoviedb.org/movie/11873-the-color-of-money/watch?locale=US",
    "providers": {
-    "stream": [
-     {
-      "id": 337,
-      "name": "Disney Plus",
-      "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-     }
-    ],
+    "stream": [],
     "free": [],
     "rent": [
      {
@@ -5358,13 +5336,7 @@
    "rating": 7.2,
    "watchLink": "https://www.themoviedb.org/movie/319888-eddie-the-eagle/watch?locale=US",
    "providers": {
-    "stream": [
-     {
-      "id": 337,
-      "name": "Disney Plus",
-      "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-     }
-    ],
+    "stream": [],
     "free": [],
     "rent": [
      {
@@ -8265,13 +8237,7 @@
    "rating": 6.6,
    "watchLink": "https://www.themoviedb.org/movie/945729-a-haunting-in-venice/watch?locale=US",
    "providers": {
-    "stream": [
-     {
-      "id": 337,
-      "name": "Disney Plus",
-      "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-     }
-    ],
+    "stream": [],
     "free": [
      {
       "id": 73,
@@ -8355,11 +8321,6 @@
    "watchLink": "https://www.themoviedb.org/movie/505026-death-on-the-nile/watch?locale=US",
    "providers": {
     "stream": [
-     {
-      "id": 337,
-      "name": "Disney Plus",
-      "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-     },
      {
       "id": 257,
       "name": "fuboTV",
@@ -10165,7 +10126,13 @@
    "rating": 6.5,
    "watchLink": "https://www.themoviedb.org/movie/9664-flyboys/watch?locale=US",
    "providers": {
-    "stream": [],
+    "stream": [
+     {
+      "id": 257,
+      "name": "fuboTV",
+      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+     }
+    ],
     "free": [
      {
       "id": 2383,
@@ -11468,11 +11435,6 @@
       "id": 9,
       "name": "Amazon Prime Video",
       "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-     },
-     {
-      "id": 337,
-      "name": "Disney Plus",
-      "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
      },
      {
       "id": 15,
@@ -13456,11 +13418,6 @@
    "watchLink": "https://www.themoviedb.org/movie/515001-jojo-rabbit/watch?locale=US",
    "providers": {
     "stream": [
-     {
-      "id": 337,
-      "name": "Disney Plus",
-      "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
-     },
      {
       "id": 257,
       "name": "fuboTV",
