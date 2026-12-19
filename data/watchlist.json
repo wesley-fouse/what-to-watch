@@ -1,7 +1,7 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-12-18T15:45:06.120Z",
+ "updated": "2026-12-19T14:58:43.360Z",
  "count": 146,
  "films": [
   {
@@ -6403,6 +6403,11 @@
       "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
      },
      {
+      "id": 331,
+      "name": "FlixFling",
+      "logo": "/hkw2s2Su8EyifB9EbbQP64Fj1xA.png"
+     },
+     {
       "id": 486,
       "name": "Spectrum On Demand",
       "logo": "/6qPtM96UZkt3Bu4ZFPsDeHFWUZ2.png"
@@ -7886,7 +7891,7 @@
     "Drama"
    ],
    "overview": "Two carefree pals traveling through rural Alabama on their way back to college are mistakenly arrested and charged with murder. Fortunately, one of them has a cousin who's a lawyer - Vincent Gambini, a former auto mechanic from Brooklyn who has just passed his bar exam after his sixth try. When he arrives with his leather-clad girlfriend to try his first case, it's a real shock - for him and the Deep South!",
-   "poster": "/iwSURa8nS2ujwrU3s1lfxxX7voH.jpg",
+   "poster": "/ex3ibPCinmOieoFz5VWGKuYhHuu.jpg",
    "rating": 7.5,
    "watchLink": "https://www.themoviedb.org/movie/10377-my-cousin-vinny/watch?locale=US",
    "providers": {
@@ -13027,6 +13032,11 @@
       "logo": "/dMMp97ZdEkokwbdjqeM12Xk0acu.png"
      },
      {
+      "id": 2383,
+      "name": "Philo",
+      "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+     },
+     {
       "id": 2736,
       "name": "Brew",
       "logo": "/mwGw3KrIZxnACdeojp2a5cO41hi.png"
@@ -13137,6 +13147,11 @@
       "id": 7,
       "name": "Fandango At Home",
       "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     },
+     {
+      "id": 2765,
+      "name": "Pijama Films",
+      "logo": "/fy6GVs6ZtKluakv0Z5nuLesmTqx.png"
      }
     ],
     "buy": [
