@@ -1,7 +1,7 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-12-19T14:58:43.360Z",
+ "updated": "2026-12-20T15:14:30.668Z",
  "count": 146,
  "films": [
   {
@@ -6466,6 +6466,11 @@
       "id": 9,
       "name": "Amazon Prime Video",
       "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     },
+     {
+      "id": 257,
+      "name": "fuboTV",
+      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
      },
      {
       "id": 2358,
