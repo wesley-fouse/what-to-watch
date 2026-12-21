@@ -1,7 +1,7 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-12-20T15:14:30.668Z",
+ "updated": "2026-12-21T18:55:09.748Z",
  "count": 146,
  "films": [
   {
@@ -5134,6 +5134,11 @@
     ],
     "free": [
      {
+      "id": 2383,
+      "name": "Philo",
+      "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+     },
+     {
       "id": 73,
       "name": "Tubi TV",
       "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
@@ -7902,6 +7907,11 @@
    "providers": {
     "stream": [
      {
+      "id": 257,
+      "name": "fuboTV",
+      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+     },
+     {
       "id": 2528,
       "name": "YouTube TV",
       "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
@@ -9101,7 +9111,7 @@
    ],
    "overview": "In an American desert town circa 1955, the itinerary of a Junior Stargazer/Space Cadet convention is spectacularly disrupted by world-changing events.",
    "poster": "/hfo7pvL9Fys7rocfL4VOzw9qDEQ.jpg",
-   "rating": 6.4,
+   "rating": 6.5,
    "watchLink": "https://www.themoviedb.org/movie/747188-asteroid-city/watch?locale=US",
    "providers": {
     "stream": [
@@ -10137,13 +10147,7 @@
    "rating": 6.5,
    "watchLink": "https://www.themoviedb.org/movie/9664-flyboys/watch?locale=US",
    "providers": {
-    "stream": [
-     {
-      "id": 257,
-      "name": "fuboTV",
-      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
-     }
-    ],
+    "stream": [],
     "free": [
      {
       "id": 2383,
@@ -11341,6 +11345,11 @@
    "providers": {
     "stream": [
      {
+      "id": 257,
+      "name": "fuboTV",
+      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+     },
+     {
       "id": 1825,
       "name": "HBO Max Amazon Channel",
       "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
@@ -11622,7 +11631,7 @@
     "Crime"
    ],
    "overview": "To take down South Boston's Irish Mafia, the police send in one of their own to infiltrate the underworld, not realizing the syndicate has done likewise. While an undercover cop curries favor with the mob kingpin, a career criminal rises through the police ranks. But both sides soon discover there's a mole among them.",
-   "poster": "/nT97ifVT2J1yMQmeq20Qblg61T.jpg",
+   "poster": "/aqfeqtqnuCk2zCG7QxVkvm7kf1O.jpg",
    "rating": 8.2,
    "watchLink": "https://www.themoviedb.org/movie/1422-the-departed/watch?locale=US",
    "providers": {
