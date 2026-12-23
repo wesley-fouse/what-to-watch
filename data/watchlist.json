@@ -1,7 +1,7 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-12-22T16:44:17.462Z",
+ "updated": "2026-12-23T16:36:18.051Z",
  "count": 146,
  "films": [
   {
@@ -131,6 +131,11 @@
       "id": 7,
       "name": "Fandango At Home",
       "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     },
+     {
+      "id": 538,
+      "name": "Plex",
+      "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
      }
     ],
     "buy": [
@@ -2769,6 +2774,11 @@
    "watchLink": "https://www.themoviedb.org/movie/24-kill-bill-vol-1/watch?locale=US",
    "providers": {
     "stream": [
+     {
+      "id": 257,
+      "name": "fuboTV",
+      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+     },
      {
       "id": 2528,
       "name": "YouTube TV",
@@ -5697,21 +5707,6 @@
       "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
      },
      {
-      "id": 363,
-      "name": "TNT",
-      "logo": "/6cgMswJ1yXtJLP1uJhM476h2WTH.png"
-     },
-     {
-      "id": 506,
-      "name": "TBS",
-      "logo": "/8MX4rbkjJUf2NMb2ZVwHq0IATJf.png"
-     },
-     {
-      "id": 507,
-      "name": "tru TV",
-      "logo": "/sksAwn7y5P55CNGZ2znVuwLNM8S.png"
-     },
-     {
       "id": 1899,
       "name": "HBO Max",
       "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
@@ -5937,11 +5932,6 @@
       "id": 538,
       "name": "Plex",
       "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
-     },
-     {
-      "id": 2409,
-      "name": "Fawesome",
-      "logo": "/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
      },
      {
       "id": 2409,
@@ -6842,11 +6832,6 @@
       "id": 613,
       "name": "Amazon Prime Video Free with Ads",
       "logo": "/fuVBtr57kxnYzOILZ38xqSmBeyR.png"
-     },
-     {
-      "id": 2409,
-      "name": "Fawesome",
-      "logo": "/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
      },
      {
       "id": 2409,
@@ -7918,11 +7903,6 @@
    "providers": {
     "stream": [
      {
-      "id": 257,
-      "name": "fuboTV",
-      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
-     },
-     {
       "id": 2528,
       "name": "YouTube TV",
       "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
@@ -8783,11 +8763,6 @@
       "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
      },
      {
-      "id": 1963,
-      "name": "Xumo Play",
-      "logo": "/n6E9OeoQicCDd43PnLsMpVIVYFK.png"
-     },
-     {
       "id": 73,
       "name": "Tubi TV",
       "logo": "/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
@@ -9377,11 +9352,6 @@
       "id": 212,
       "name": "Hoopla",
       "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
-     },
-     {
-      "id": 2409,
-      "name": "Fawesome",
-      "logo": "/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
      },
      {
       "id": 2409,
@@ -10163,7 +10133,13 @@
    "rating": 6.5,
    "watchLink": "https://www.themoviedb.org/movie/9664-flyboys/watch?locale=US",
    "providers": {
-    "stream": [],
+    "stream": [
+     {
+      "id": 257,
+      "name": "fuboTV",
+      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+     }
+    ],
     "free": [
      {
       "id": 2383,
@@ -10204,11 +10180,6 @@
       "id": 538,
       "name": "Plex",
       "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
-     },
-     {
-      "id": 2409,
-      "name": "Fawesome",
-      "logo": "/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
      },
      {
       "id": 2409,
@@ -11193,11 +11164,6 @@
       "id": 235,
       "name": "YouTube Free",
       "logo": "/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
-     },
-     {
-      "id": 2409,
-      "name": "Fawesome",
-      "logo": "/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
      },
      {
       "id": 2409,
@@ -13132,11 +13098,6 @@
       "logo": "/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
      },
      {
-      "id": 2409,
-      "name": "Fawesome",
-      "logo": "/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
-     },
-     {
       "id": 1957,
       "name": "Cineverse",
       "logo": "/rqCIpmrCBpnL6oliak6E1mrq5DD.png"
@@ -13386,11 +13347,6 @@
       "id": 538,
       "name": "Plex",
       "logo": "/blAEhvx3XX8sV0fFVFk88FFjubs.png"
-     },
-     {
-      "id": 2409,
-      "name": "Fawesome",
-      "logo": "/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
      },
      {
       "id": 2409,
