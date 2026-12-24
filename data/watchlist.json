@@ -1,7 +1,7 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-12-23T16:36:18.051Z",
+ "updated": "2026-12-24T16:28:58.034Z",
  "count": 146,
  "films": [
   {
@@ -2089,6 +2089,11 @@
      }
     ],
     "free": [
+     {
+      "id": 299,
+      "name": "Sling TV",
+      "logo": "/7thVkhxm23OSYzxtStZINh32wab.png"
+     },
      {
       "id": 457,
       "name": "VIX ",
@@ -11337,11 +11342,6 @@
    "providers": {
     "stream": [
      {
-      "id": 257,
-      "name": "fuboTV",
-      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
-     },
-     {
       "id": 1825,
       "name": "HBO Max Amazon Channel",
       "logo": "/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
@@ -11437,7 +11437,7 @@
     "Action",
     "Thriller"
    ],
-   "overview": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has manages to escape... An off-duty cop hiding somewhere inside. He's alone, tired... and the only chance anyone has got.",
+   "overview": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has managed to escape - an off-duty cop hiding somewhere inside. He's alone, tired - and the only chance anyone has got.",
    "poster": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
    "rating": 7.8,
    "watchLink": "https://www.themoviedb.org/movie/562-die-hard/watch?locale=US",
@@ -12577,6 +12577,11 @@
       "logo": "/cltb8XKan9ierp23ItPmCOcVLRa.png"
      },
      {
+      "id": 299,
+      "name": "Sling TV",
+      "logo": "/7thVkhxm23OSYzxtStZINh32wab.png"
+     },
+     {
       "id": 439,
       "name": "Shout! Factory TV",
       "logo": "/ezTLm8lPMse9QRKTYInPOBD2jUM.png"
@@ -13068,6 +13073,11 @@
       "logo": "/ezTsuy3T7Byi7XRbAozgJrsnbQC.png"
      },
      {
+      "id": 299,
+      "name": "Sling TV",
+      "logo": "/7thVkhxm23OSYzxtStZINh32wab.png"
+     },
+     {
       "id": 300,
       "name": "Pluto TV",
       "logo": "/fN4czqaMQNLeF6sSSIjGbAWzvwK.png"
@@ -13342,6 +13352,11 @@
       "id": 212,
       "name": "Hoopla",
       "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+     },
+     {
+      "id": 299,
+      "name": "Sling TV",
+      "logo": "/7thVkhxm23OSYzxtStZINh32wab.png"
      },
      {
       "id": 538,
