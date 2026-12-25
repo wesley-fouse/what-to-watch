@@ -1,7 +1,7 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-12-24T16:28:58.034Z",
+ "updated": "2026-12-25T16:34:13.849Z",
  "count": 146,
  "films": [
   {
@@ -3659,7 +3659,7 @@
     "Comedy"
    ],
    "overview": "Unscrupulous boxing promoters, violent bookies, a Russian gangster, incompetent amateur robbers, and supposedly Jewish jewellers fight to track down a priceless stolen diamond.",
-   "poster": "/kIBMvdZ3qLUycHLbT6IFs7UtaCq.jpg",
+   "poster": "/kJZoAHq1SLDdWjeNGtlHAnGpmFV.jpg",
    "rating": 7.8,
    "watchLink": "https://www.themoviedb.org/movie/107-snatch/watch?locale=US",
    "providers": {
@@ -4310,6 +4310,11 @@
      }
     ],
     "free": [
+     {
+      "id": 299,
+      "name": "Sling TV",
+      "logo": "/7thVkhxm23OSYzxtStZINh32wab.png"
+     },
      {
       "id": 457,
       "name": "VIX ",
@@ -9595,6 +9600,11 @@
       "id": 212,
       "name": "Hoopla",
       "logo": "/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+     },
+     {
+      "id": 300,
+      "name": "Pluto TV",
+      "logo": "/fN4czqaMQNLeF6sSSIjGbAWzvwK.png"
      }
     ],
     "rent": [
@@ -10138,13 +10148,7 @@
    "rating": 6.5,
    "watchLink": "https://www.themoviedb.org/movie/9664-flyboys/watch?locale=US",
    "providers": {
-    "stream": [
-     {
-      "id": 257,
-      "name": "fuboTV",
-      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
-     }
-    ],
+    "stream": [],
     "free": [
      {
       "id": 2383,
@@ -10175,6 +10179,11 @@
       "id": 332,
       "name": "Fandango at Home Free",
       "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     },
+     {
+      "id": 299,
+      "name": "Sling TV",
+      "logo": "/7thVkhxm23OSYzxtStZINh32wab.png"
      },
      {
       "id": 300,
@@ -12878,6 +12887,11 @@
       "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
      },
      {
+      "id": 2383,
+      "name": "Philo",
+      "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+     },
+     {
       "id": 363,
       "name": "TNT",
       "logo": "/6cgMswJ1yXtJLP1uJhM476h2WTH.png"
@@ -13404,6 +13418,11 @@
       "id": 7,
       "name": "Fandango At Home",
       "logo": "/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+     },
+     {
+      "id": 2765,
+      "name": "Pijama Films",
+      "logo": "/fy6GVs6ZtKluakv0Z5nuLesmTqx.png"
      }
     ],
     "buy": [
