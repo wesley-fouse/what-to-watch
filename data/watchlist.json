@@ -1,7 +1,7 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-12-25T16:34:13.849Z",
+ "updated": "2026-12-26T15:41:20.786Z",
  "count": 146,
  "films": [
   {
@@ -2780,11 +2780,6 @@
    "providers": {
     "stream": [
      {
-      "id": 257,
-      "name": "fuboTV",
-      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
-     },
-     {
       "id": 2528,
       "name": "YouTube TV",
       "logo": "/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
@@ -5163,6 +5158,11 @@
       "id": 2383,
       "name": "Philo",
       "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+     },
+     {
+      "id": 299,
+      "name": "Sling TV",
+      "logo": "/7thVkhxm23OSYzxtStZINh32wab.png"
      },
      {
       "id": 73,
@@ -10148,7 +10148,13 @@
    "rating": 6.5,
    "watchLink": "https://www.themoviedb.org/movie/9664-flyboys/watch?locale=US",
    "providers": {
-    "stream": [],
+    "stream": [
+     {
+      "id": 257,
+      "name": "fuboTV",
+      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+     }
+    ],
     "free": [
      {
       "id": 2383,
@@ -10484,7 +10490,7 @@
    ],
    "overview": "Recently deceased, a white-sheeted ghost returns to his suburban home to console his bereft wife, only to find that in his spectral state he has become unstuck in time, forced to watch passively as the life he knew and the woman he loves slowly slip away.",
    "poster": "/rp5JPIyZi9sMob15l46zNQLe5cO.jpg",
-   "rating": 7.1,
+   "rating": 7,
    "watchLink": "https://www.themoviedb.org/movie/428449-a-ghost-story/watch?locale=US",
    "providers": {
     "stream": [
@@ -12887,6 +12893,11 @@
       "logo": "/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
      },
      {
+      "id": 257,
+      "name": "fuboTV",
+      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+     },
+     {
       "id": 2383,
       "name": "Philo",
       "logo": "/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
@@ -13319,6 +13330,11 @@
       "id": 9,
       "name": "Amazon Prime Video",
       "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+     },
+     {
+      "id": 257,
+      "name": "fuboTV",
+      "logo": "/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
      },
      {
       "id": 2303,
