@@ -1,8 +1,8 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-12-28T19:59:43.321Z",
- "count": 143,
+ "updated": "2026-12-29T17:14:36.076Z",
+ "count": 142,
  "films": [
   {
    "slug": "the-thursday-murder-club",
@@ -147,7 +147,7 @@
    ],
    "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
    "poster": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-   "rating": 8.2,
+   "rating": 8.3,
    "watchLink": "https://www.themoviedb.org/movie/1765072-you-can-see-everything/watch?locale=US",
    "providers": {
     "stream": [],
@@ -718,98 +718,6 @@
       "id": 7,
       "name": "Fandango At Home",
       "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
-     }
-    ],
-    "buy": [
-     {
-      "id": 10,
-      "name": "Amazon Video",
-      "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
-     },
-     {
-      "id": 2,
-      "name": "Apple TV Store",
-      "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
-     },
-     {
-      "id": 3,
-      "name": "Google Play Movies",
-      "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
-     },
-     {
-      "id": 192,
-      "name": "YouTube",
-      "logo": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png"
-     },
-     {
-      "id": 7,
-      "name": "Fandango At Home",
-      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
-     }
-    ]
-   }
-  },
-  {
-   "slug": "hamnet",
-   "url": "https://letterboxd.com/film/hamnet/",
-   "tmdbId": 858024,
-   "tmdbType": "movie",
-   "idv": 2,
-   "title": "Hamnet",
-   "year": 2025,
-   "runtime": 125,
-   "genres": [
-    "Drama",
-    "Romance"
-   ],
-   "overview": "The powerful story of love and loss that inspired the creation of Shakespeare's timeless masterpiece, Hamlet.",
-   "poster": "/vbeyOZm2bvBXcbgPD3v6o94epPX.jpg",
-   "rating": 7.7,
-   "watchLink": "https://www.themoviedb.org/movie/858024-hamnet/watch?locale=US",
-   "providers": {
-    "stream": [
-     {
-      "id": 8,
-      "name": "Netflix",
-      "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-     },
-     {
-      "id": 1796,
-      "name": "Netflix Standard with Ads",
-      "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
-     }
-    ],
-    "free": [],
-    "rent": [
-     {
-      "id": 10,
-      "name": "Amazon Video",
-      "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
-     },
-     {
-      "id": 2,
-      "name": "Apple TV Store",
-      "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
-     },
-     {
-      "id": 3,
-      "name": "Google Play Movies",
-      "logo": "/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
-     },
-     {
-      "id": 192,
-      "name": "YouTube",
-      "logo": "/azVokk6IrHkDzb0HdxP8Hv2UdRL.png"
-     },
-     {
-      "id": 7,
-      "name": "Fandango At Home",
-      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
-     },
-     {
-      "id": 331,
-      "name": "FlixFling",
-      "logo": "/evn6Ed6uIHQnTMKt9cuHtV9IqfJ.png"
      }
     ],
     "buy": [
@@ -4989,11 +4897,6 @@
       "logo": "/ayl159JbbPi1VccsaNeLxkKTCgv.png"
      },
      {
-      "id": 299,
-      "name": "Sling TV",
-      "logo": "/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
-     },
-     {
       "id": 73,
       "name": "Tubi TV",
       "logo": "/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
@@ -7253,11 +7156,6 @@
       "id": 332,
       "name": "Fandango at Home Free",
       "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
-     },
-     {
-      "id": 73,
-      "name": "Tubi TV",
-      "logo": "/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
      }
     ],
     "rent": [
@@ -9854,13 +9752,7 @@
    "rating": 6.5,
    "watchLink": "https://www.themoviedb.org/movie/9664-flyboys/watch?locale=US",
    "providers": {
-    "stream": [
-     {
-      "id": 257,
-      "name": "fuboTV",
-      "logo": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
-     }
-    ],
+    "stream": [],
     "free": [
      {
       "id": 2383,
@@ -9891,6 +9783,11 @@
       "id": 332,
       "name": "Fandango at Home Free",
       "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
+     },
+     {
+      "id": 299,
+      "name": "Sling TV",
+      "logo": "/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
      },
      {
       "id": 300,
@@ -11057,6 +10954,11 @@
    "watchLink": "https://www.themoviedb.org/movie/120-the-lord-of-the-rings-the-fellowship-of-the-ring/watch?locale=US",
    "providers": {
     "stream": [
+     {
+      "id": 257,
+      "name": "fuboTV",
+      "logo": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
+     },
      {
       "id": 1825,
       "name": "HBO Max Amazon Channel",
@@ -12291,6 +12193,11 @@
       "id": 191,
       "name": "Kanopy",
       "logo": "/tz5X8LglTKvLbpnCYU15b3IybRY.png"
+     },
+     {
+      "id": 299,
+      "name": "Sling TV",
+      "logo": "/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
      },
      {
       "id": 439,
