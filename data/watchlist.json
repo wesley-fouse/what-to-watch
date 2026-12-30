@@ -1,7 +1,7 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-12-29T17:14:36.076Z",
+ "updated": "2026-12-30T16:58:54.324Z",
  "count": 142,
  "films": [
   {
@@ -147,7 +147,7 @@
    ],
    "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
    "poster": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-   "rating": 8.3,
+   "rating": 8.2,
    "watchLink": "https://www.themoviedb.org/movie/1765072-you-can-see-everything/watch?locale=US",
    "providers": {
     "stream": [],
@@ -6749,6 +6749,16 @@
    "providers": {
     "stream": [
      {
+      "id": 8,
+      "name": "Netflix",
+      "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+     },
+     {
+      "id": 1796,
+      "name": "Netflix Standard with Ads",
+      "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
+     },
+     {
       "id": 2745,
       "name": "Sony Pictures Core Amazon Channel",
       "logo": "/uLHUS2EcpRZnPt14xSb7PjIj7oN.png"
@@ -7151,11 +7161,6 @@
       "id": 212,
       "name": "Hoopla",
       "logo": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
-     },
-     {
-      "id": 332,
-      "name": "Fandango at Home Free",
-      "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
      }
     ],
     "rent": [
@@ -8370,6 +8375,11 @@
       "id": 332,
       "name": "Fandango at Home Free",
       "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
+     },
+     {
+      "id": 235,
+      "name": "YouTube Free",
+      "logo": "/bgJgtAcu1GZDvqUZq58xXXz2DCW.png"
      },
      {
       "id": 538,
@@ -11245,7 +11255,13 @@
    "rating": 8.2,
    "watchLink": "https://www.themoviedb.org/movie/1422-the-departed/watch?locale=US",
    "providers": {
-    "stream": [],
+    "stream": [
+     {
+      "id": 257,
+      "name": "fuboTV",
+      "logo": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
+     }
+    ],
     "free": [],
     "rent": [
      {
@@ -12821,11 +12837,6 @@
       "id": 9,
       "name": "Amazon Prime Video",
       "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
-     },
-     {
-      "id": 257,
-      "name": "fuboTV",
-      "logo": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
      },
      {
       "id": 2303,
