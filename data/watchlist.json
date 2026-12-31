@@ -1,7 +1,7 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-12-30T16:58:54.324Z",
+ "updated": "2026-12-31T17:10:19.350Z",
  "count": 142,
  "films": [
   {
@@ -1733,11 +1733,6 @@
       "id": 191,
       "name": "Kanopy",
       "logo": "/tz5X8LglTKvLbpnCYU15b3IybRY.png"
-     },
-     {
-      "id": 212,
-      "name": "Hoopla",
-      "logo": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
      }
     ],
     "rent": [
@@ -3299,7 +3294,7 @@
     "Drama"
    ],
    "overview": "Near a gray and unnamed city is the Zone, a place guarded by barbed wire and soldiers, and where the normal laws of physics are victim to frequent anomalies. A stalker guides two men into the Zone, specifically to an area in which deep-seated desires are granted.",
-   "poster": "/1qhOyf5C4s9ZdvY8d5JDx9DFMeT.jpg",
+   "poster": "/wHS6g6AVPcJ0uAV8EL10mVEOBos.jpg",
    "rating": 8.1,
    "watchLink": "https://www.themoviedb.org/movie/1398-stalker/watch?locale=US",
    "providers": {
@@ -3835,11 +3830,6 @@
       "id": 191,
       "name": "Kanopy",
       "logo": "/tz5X8LglTKvLbpnCYU15b3IybRY.png"
-     },
-     {
-      "id": 212,
-      "name": "Hoopla",
-      "logo": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
      }
     ],
     "rent": [
@@ -5543,11 +5533,6 @@
       "logo": "/tz5X8LglTKvLbpnCYU15b3IybRY.png"
      },
      {
-      "id": 212,
-      "name": "Hoopla",
-      "logo": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
-     },
-     {
       "id": 332,
       "name": "Fandango at Home Free",
       "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
@@ -6309,11 +6294,6 @@
       "id": 191,
       "name": "Kanopy",
       "logo": "/tz5X8LglTKvLbpnCYU15b3IybRY.png"
-     },
-     {
-      "id": 212,
-      "name": "Hoopla",
-      "logo": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
      },
      {
       "id": 332,
@@ -7256,11 +7236,6 @@
       "logo": "/tz5X8LglTKvLbpnCYU15b3IybRY.png"
      },
      {
-      "id": 212,
-      "name": "Hoopla",
-      "logo": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
-     },
-     {
       "id": 538,
       "name": "Plex",
       "logo": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png"
@@ -7692,13 +7667,7 @@
    "rating": 7.8,
    "watchLink": "https://www.themoviedb.org/movie/10774-network/watch?locale=US",
    "providers": {
-    "stream": [
-     {
-      "id": 361,
-      "name": "TCM",
-      "logo": "/elu5IKQ5snXkDIUySRDwMErwfVw.png"
-     }
-    ],
+    "stream": [],
     "free": [],
     "rent": [
      {
@@ -8367,11 +8336,6 @@
       "logo": "/tz5X8LglTKvLbpnCYU15b3IybRY.png"
      },
      {
-      "id": 212,
-      "name": "Hoopla",
-      "logo": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
-     },
-     {
       "id": 332,
       "name": "Fandango at Home Free",
       "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
@@ -8973,11 +8937,6 @@
       "logo": "/iS5etKRskm6MU7gZ5T4MEiler0g.png"
      },
      {
-      "id": 212,
-      "name": "Hoopla",
-      "logo": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
-     },
-     {
       "id": 2409,
       "name": "Fawesome",
       "logo": "/j2eZiMDNQ6SDNZOu9LJ3wpN5tMx.png"
@@ -9097,11 +9056,6 @@
       "logo": "/tz5X8LglTKvLbpnCYU15b3IybRY.png"
      },
      {
-      "id": 212,
-      "name": "Hoopla",
-      "logo": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
-     },
-     {
       "id": 332,
       "name": "Fandango at Home Free",
       "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
@@ -9209,11 +9163,6 @@
       "id": 191,
       "name": "Kanopy",
       "logo": "/tz5X8LglTKvLbpnCYU15b3IybRY.png"
-     },
-     {
-      "id": 212,
-      "name": "Hoopla",
-      "logo": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
      },
      {
       "id": 300,
@@ -9762,7 +9711,13 @@
    "rating": 6.5,
    "watchLink": "https://www.themoviedb.org/movie/9664-flyboys/watch?locale=US",
    "providers": {
-    "stream": [],
+    "stream": [
+     {
+      "id": 257,
+      "name": "fuboTV",
+      "logo": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
+     }
+    ],
     "free": [
      {
       "id": 2383,
@@ -11357,11 +11312,6 @@
      }
     ],
     "free": [
-     {
-      "id": 212,
-      "name": "Hoopla",
-      "logo": "/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
-     },
      {
       "id": 73,
       "name": "Tubi TV",
