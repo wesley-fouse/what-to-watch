@@ -1,7 +1,7 @@
 {
  "user": "wesleyfouse",
  "region": "US",
- "updated": "2026-12-31T17:10:19.350Z",
+ "updated": "2027-01-01T17:22:05.513Z",
  "count": 142,
  "films": [
   {
@@ -59,18 +59,7 @@
    "rating": 7.9,
    "watchLink": "https://www.themoviedb.org/movie/122906-about-time/watch?locale=US",
    "providers": {
-    "stream": [
-     {
-      "id": 8,
-      "name": "Netflix",
-      "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-     },
-     {
-      "id": 1796,
-      "name": "Netflix Standard with Ads",
-      "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
-     }
-    ],
+    "stream": [],
     "free": [],
     "rent": [
      {
@@ -147,7 +136,7 @@
    ],
    "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
    "poster": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-   "rating": 8.2,
+   "rating": 8.3,
    "watchLink": "https://www.themoviedb.org/movie/1765072-you-can-see-everything/watch?locale=US",
    "providers": {
     "stream": [],
@@ -3482,18 +3471,7 @@
    "rating": 8,
    "watchLink": "https://www.themoviedb.org/movie/11778-the-deer-hunter/watch?locale=US",
    "providers": {
-    "stream": [
-     {
-      "id": 8,
-      "name": "Netflix",
-      "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-     },
-     {
-      "id": 1796,
-      "name": "Netflix Standard with Ads",
-      "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
-     }
-    ],
+    "stream": [],
     "free": [],
     "rent": [
      {
@@ -4882,11 +4860,6 @@
     ],
     "free": [
      {
-      "id": 2383,
-      "name": "Philo",
-      "logo": "/ayl159JbbPi1VccsaNeLxkKTCgv.png"
-     },
-     {
       "id": 73,
       "name": "Tubi TV",
       "logo": "/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
@@ -5536,16 +5509,6 @@
       "id": 332,
       "name": "Fandango at Home Free",
       "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
-     },
-     {
-      "id": 538,
-      "name": "Plex",
-      "logo": "/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png"
-     },
-     {
-      "id": 2409,
-      "name": "Fawesome",
-      "logo": "/j2eZiMDNQ6SDNZOu9LJ3wpN5tMx.png"
      },
      {
       "id": 1963,
@@ -6912,11 +6875,6 @@
    "watchLink": "https://www.themoviedb.org/movie/68734-argo/watch?locale=US",
    "providers": {
     "stream": [
-     {
-      "id": 257,
-      "name": "fuboTV",
-      "logo": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
-     },
      {
       "id": 2303,
       "name": "Paramount Plus Premium",
@@ -9750,11 +9708,6 @@
       "logo": "/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
      },
      {
-      "id": 299,
-      "name": "Sling TV",
-      "logo": "/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
-     },
-     {
       "id": 300,
       "name": "Pluto TV",
       "logo": "/7tzScXyBQRd9wasxm7Qk3MRDZ6J.png"
@@ -11923,18 +11876,7 @@
    "rating": 8.2,
    "watchLink": "https://www.themoviedb.org/movie/111-scarface/watch?locale=US",
    "providers": {
-    "stream": [
-     {
-      "id": 8,
-      "name": "Netflix",
-      "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-     },
-     {
-      "id": 1796,
-      "name": "Netflix Standard with Ads",
-      "logo": "/5LI5vushNklC7TYvvKit2uLZP38.png"
-     }
-    ],
+    "stream": [],
     "free": [],
     "rent": [
      {
@@ -12344,11 +12286,6 @@
    "watchLink": "https://www.themoviedb.org/movie/804-roman-holiday/watch?locale=US",
    "providers": {
     "stream": [
-     {
-      "id": 257,
-      "name": "fuboTV",
-      "logo": "/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
-     },
      {
       "id": 583,
       "name": "MGM+ Amazon Channel",
